@@ -1,0 +1,48 @@
+/* ===============================
+   PART 1: CSS3 Transitions & Animations
+   =============================== */
+
+/* Button hover with transition */
+.fancy-btn {
+    background: #6c63ff;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  .fancy-btn:hover {
+    background: #4e4ac7;
+    transform: scale(1.1);
+  }
+  
+  /* Simple keyframe animation */
+  .animated-box {
+    width: 80px;
+    height: 80px;
+    background: tomato;
+    margin-top: 20px;
+    animation: bounce 2s infinite alternate;
+  }
+  
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-50px); }
+  }
+  
+  /* ===============================
+     PART 3: Combined CSS + JS Animations
+     =============================== */
+  .js-box {
+    width: 100px;
+    height: 100px;
+    background: teal;
+    margin-top: 20px;
+    transition: transform 1s ease, opacity 1s ease;
+  }
+  .js-box.animate {
+    transform: rotate(360deg) scale(1.5);
+    opacity: 0.5;
+  }
+  
